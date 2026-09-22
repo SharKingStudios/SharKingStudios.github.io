@@ -8,11 +8,25 @@ const tSite = useTranslations(lang, 'site');
 ---
 
 <footer class="py-6 mt-auto text-center text-sm text-muted-foreground">
-  <div class="container mx-auto px-4">
+  <div class="container mx-auto flex flex-col items-center gap-4 px-4">
     <p>
       &copy; {new Date().getFullYear()}{' '}{tSite('title')}.{' '}
       {tFooter('rights')}
     </p>
+    <div class="flex items-center gap-3 text-center text-xs leading-tight">
+      <a href="https://anicetus.dev/webring" aria-label="Visit the Anicetus webring">
+        <img
+          src="https://anicetus.dev/webring/img.png"
+          alt="Anicetus webring"
+          class="w-24 object-cover object-center"
+        />
+      </a>
+      <nav class="flex flex-col items-start gap-1" aria-label="Anicetus webring navigation">
+        <a class="hover:text-foreground" href="https://anicetus.dev/webring?action=previous">previous</a>
+        <a class="hover:text-foreground" href="https://anicetus.dev/webring?action=random">random</a>
+        <a class="hover:text-foreground" href="https://anicetus.dev/webring?action=next">next</a>
+      </nav>
+    </div>
     <!-- <p class="mt-1 text-xs">Jack of all trades but master of some.</p> -->
   </div>
 </footer>
