@@ -15,15 +15,19 @@ relatedPosts: ['en/riptide', 'en/splashpad']
 
 import Gallery from '@/features/blog/components/Gallery.astro';
 
-# Fracture
+# Fracture - The Infinitely Chainable MIDI Keyboard
 
-### A modular, glowing wall of keys with its own brain, synth, and buzzer per board.
+### A modular keyboard where every two-octave section is its own synth module.
+
+Fracture is an ESP32-S3 MIDI keyboard designed to grow by connecting more keyboard sections. Each board adds two octaves of hall-effect keys, function keys, local audio hardware, and addressable LEDs; the connected boards operate as one instrument.
+
+I wanted a MIDI keyboard that was configurable beyond its original layout. Fracture was my attempt to make a modular system where every section contributes keys, sound, lighting, and its own place in the full instrument.
+
+> **Project status:** Built and working. A demo is in progress.
 
 ---
 
 ## Renders
-
-_Visuals because everyone loves eye candy._
 
 <Gallery
   images={[{ src: '/assets/fracture/Render-Top.png', alt: 'Front Render' }]}
@@ -148,11 +152,7 @@ All the silicon, magnetics, and glowsticks live **[here](https://github.com/Shar
 
 ## Why?
 
-Because regular MIDI controllers are boring. Off-the-shelf keyboards don’t re-map themselves and you usually can't chain them together.
-
-Fracture exists to be modular, mildly smart, and just slightly over-engineered.
-
-I honestly thought this would be an easier project, but feature creep got the best of me...
+Fracture started with the idea of a MIDI keyboard that could change shape and capability by adding more sections. The project became a modular instrument where each section contributes input, sound, lighting, and expansion capacity.
 
 ---
 

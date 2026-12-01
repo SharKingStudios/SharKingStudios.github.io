@@ -15,9 +15,15 @@ relatedPosts: ['en/guardrail-fc', 'en/yuzu-pocket', 'en/carkit']
 
 import Gallery from '@/features/blog/components/Gallery.astro';
 
-# Nif-T - An all in one smart home automation board
+# Nif-T - An All-in-One Smart-Home Automation Board
 
-### A No-Nonsense Ethernet + PoE Smart-Home Controller
+### Wired relay control for Home Assistant projects.
+
+Nif-T is an ESP32-based smart-home controller built around eight relay outputs, Ethernet, and Power over Ethernet. It puts the controller, its network connection, and its physical outputs on one board for automation projects that need to switch real devices.
+
+I created Nif-T partly because I wanted to figure out how Ethernet worked by trying my hand at a practical implementation. Since the board has PoE, it can work in an area further from the rest of the network and power hardware with a single Ethernet cable run.
+
+> **Project status:** The board is built and the project is otherwise complete. Ethernet is the one known hardware issue and is tracked in [Issue #1](https://github.com/SharKingStudios/Nif-T/issues/1).
 
 ---
 
@@ -211,19 +217,7 @@ At a high level:
 
 ## Why?
 
-Because:
-
-- Wi-Fi smart plugs are flaky
-- Ethernet is king
-- PoE makes installs clean
-- And sometimes you just want a _solid, hackable, relay board_ that plays nicely with modern home automation
-
-Nif-T exists to be:
-
-- Boring in the best way
-- Reliable
-- Predictable
-- And extremely easy to integrate into a real automation stack
+I built Nif-T to learn Ethernet through a practical controller and to simplify an installation that needs network access, power, and physical relay outputs in one location.
 
 ---
 

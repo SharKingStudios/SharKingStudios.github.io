@@ -17,13 +17,17 @@ import Gallery from '@/features/blog/components/Gallery.astro';
 
 # Guardrail FC - A Flight Assist that helps you not crash!
 
-### With a side of data logging and autopilot.
+### Flight stabilization, guarded automatic throttle, and onboard flight logging.
+
+Guardrail FC is an RP2040-based controller that sits between an RC receiver and an aircraft's servos and throttle. It preserves the pilot's commands while adding configurable roll and pitch assistance, and it records flight data to onboard flash for later review.
+
+I have been interested in RC planes and drones for a while, and I wanted a platform where I could experiment with my own flight-control software. After a friend crashed a custom-built plane, I started thinking about an assist controller that could help keep an aircraft within recoverable flight attitudes while still leaving the pilot in control.
+
+> **Project status:** The PCB design and configurable MicroPython firmware are included. The controller has not yet been flight-tested.
 
 ---
 
 ## Renders
-
-_visuals because everyone loves eye candy._
 
 <Gallery
   images={[
@@ -139,7 +143,7 @@ See the [`Firmware/README.md`](https://github.com/SharKingStudios/Guardrail-FC/b
 
 ### Why?
 
-Because crashing is bad, and this board helps you not crash! I've had an interest in RC planes and drones for a while, and by making this board, I can run whatever kind of firmware I want to create interesting flight characteristics. One of my friends recently created and crashed their custom built plane, and I wanted to make something that might have been able to save it!
+Guardrail FC began as a way to experiment with my own flight-control software for RC aircraft. It is intended to add a configurable safety layer without replacing the pilot or the need for careful airframe testing.
 
 ---
 
